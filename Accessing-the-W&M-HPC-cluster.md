@@ -10,4 +10,4 @@ From stat.wm.edu you can login to one of the HPC servers (eg. vortex)
 
 On a node like vortex you should be placed in your home directory /sciclone/home10/username/ where you can create directories, files, etc.  Some very useful tutorials can be found on the HPC’s webpage http://www.wm.edu/offices/it/services/hpc/using/tutorials/index.php
 
-Once you're on a sciclone node you can follow the README in this repository for instructions on setting up your environment.
+Once you're on a sciclone node you can follow the [README](https://github.com/jrstevenjlab/wm_gluex/blob/master/README.md) in this repository for instructions on setting up your environment.
