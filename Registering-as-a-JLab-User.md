@@ -1,5 +1,4 @@
-Information on registering as a JLab User is provided at 
-https://www.jlab.org/hr/jris/processing.html
+Information on registering as a JLab User is provided at https://www.jlab.org/hr/jris/processing.html
 
 The direct link to the form that needs to be filled out is
 https://misportal.jlab.org/jlabAccess/
