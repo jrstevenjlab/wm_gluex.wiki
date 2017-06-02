@@ -6,5 +6,4 @@ For example, if you want to calculate the "Kinematic Fit Confidence Level" you n
 
 `double locKinFitConfidenceLevel = dComboWrapper->Get_ConfidenceLevel_KinFit();`
 
-Similar functions exist for the other wrappers including the DNeutralParticleHypothesis and DChargedTrackHypothesis objects for the individual particles.
-
+Similar functions exist to obtain information from the other wrappers including the DNeutralParticleHypothesis and DChargedTrackHypothesis objects for the individual particles.
