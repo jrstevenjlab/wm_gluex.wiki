@@ -10,6 +10,6 @@
 
 [[GlueX Analysis TTree Documentation]]
 
-[https://halldweb.jlab.org/wiki/index.php/Main_Page GlueX Wiki]
+[GlueX Wiki](https://halldweb.jlab.org/wiki/index.php/Main_Page)
 
-[http://www.gluex.org/GlueX/Home.html GlueX Collaboration Page]
+[GlueX Collaboration Page](http://www.gluex.org/GlueX/Home.html)
