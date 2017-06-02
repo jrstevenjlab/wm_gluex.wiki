@@ -1,12 +1,12 @@
-Welcome to the wm_gluex wiki!  
+# Welcome to the wm_gluex wiki!  
 
-== Accounts and Registrations: ==
+## Accounts and Registrations:
 
 [[Accessing the W&M HPC cluster]]
 
 [[Registering as a JLab User]]
 
-== Useful links: ==
+## Useful links:
 
 [[GlueX Analysis TTree Documentation]]
 
