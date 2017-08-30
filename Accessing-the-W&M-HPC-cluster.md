@@ -15,4 +15,4 @@ Once you're on a sciclone node you can follow the [README](https://github.com/jr
 
 ***
 
-**Note: **For Windows users, there are some helpful instructions from the JLab Computer Center ( https://cc.jlab.org/windows/X11onWindows) on how to run an X-server on your Windows PC, which provides the graphical interface with the HPC servers that is needed to view histograms in ROOT, etc.
+**Note:** For Windows users, there are some helpful instructions from the JLab Computer Center ( https://cc.jlab.org/windows/X11onWindows) on how to run an X-server on your Windows PC, which provides the graphical interface with the HPC servers that is needed to view histograms in ROOT, etc.
