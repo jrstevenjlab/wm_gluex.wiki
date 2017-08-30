@@ -12,4 +12,7 @@ On a node like vortex you should be placed in your home directory /sciclone/home
 
 Once you're on a sciclone node you can follow the [README](https://github.com/jrstevenjlab/wm_gluex/blob/master/README.md) in this repository for instructions on setting up your environment.
 
-Note: For Windows users, there are some helpful instructions from the JLab Computer Center ( https://cc.jlab.org/windows/X11onWindows) on how to run an X-server on your Windows PC, which provides the graphical interface with the HPC servers that is needed to view histograms in ROOT, etc.
+
+***
+
+**Note: **For Windows users, there are some helpful instructions from the JLab Computer Center ( https://cc.jlab.org/windows/X11onWindows) on how to run an X-server on your Windows PC, which provides the graphical interface with the HPC servers that is needed to view histograms in ROOT, etc.
