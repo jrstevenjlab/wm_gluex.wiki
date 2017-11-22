@@ -4,7 +4,7 @@
 
 [[Accessing the W&M HPC cluster]]
 
-[[Transferring files to/from the W&M HPC cluster|Transferring-files-to-from-W&M-HPC-cluster]]
+[[Transferring files to/from the W&M HPC cluster|Transferring-files-to-from-WM-HPC-cluster]]
 
 [[Registering as a JLab User]]
 
