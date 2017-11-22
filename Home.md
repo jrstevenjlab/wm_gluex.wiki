@@ -2,7 +2,7 @@
 
 ## Accounts and Registrations:
 
-[[Accessing the W&M HPC cluster]]
+[[Accessing the W&M HPC cluster|Accessing-the-WM-HPC-cluster]]
 
 [[Transferring files to/from the W&M HPC cluster|Transferring-files-to-from-WM-HPC-cluster]]
 
