@@ -8,6 +8,10 @@
 
 [[Registering as a JLab User]]
 
+## Useful information for running on W&M HPC
+
+[[Debugging DSelector outside of PROOF]]
+
 ## Useful links:
 
 [[GlueX Analysis TTree Documentation]]
