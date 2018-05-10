@@ -14,6 +14,8 @@
 
 ## Useful links:
 
+[How to use GitHub](https://halldweb.jlab.org/wiki/index.php/Guide_to_Using_Git)
+
 [[GlueX Analysis TTree Documentation]]
 
 [GlueX Wiki](https://halldweb.jlab.org/wiki/index.php/Main_Page)
