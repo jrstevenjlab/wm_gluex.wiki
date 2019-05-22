@@ -18,7 +18,7 @@ There are logs for each of the individual cores in the directory ~/.proof/, at a
 
 `~/.proof/wm_gluex-analysis-<channel>-selector/session-<server name>-<lots of random numbers>/worker-0.<N>.log`
 
-where you can sometimes find enough information to debug the error in your DSelectory_*.C file.  
+where you can sometimes find enough information to debug the error in your DSelector_*.C file.  
 
 
 However it can sometimes be easier to debug using just a single CPU core, which you can do by running over a single ROOT TTree without PROOF using the following commands:
