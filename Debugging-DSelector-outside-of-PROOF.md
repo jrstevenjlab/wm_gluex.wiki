@@ -24,10 +24,10 @@ where you can sometimes find enough information to debug the error in your DSele
 
 However it can sometimes be easier to debug using just a single CPU core, which you can do by running over a single ROOT TTree without PROOF using the following commands:
 
-[vortex] root.exe -l tree_<channel>.root
-root [0] 
-Attaching file tree_<channel>.root as _file0...
-root [1] channel_Tree->Process("DSelector_channel.C+")
+`[vortex] root.exe -l tree_<channel>.root`
+`root [0] `
+`Attaching file tree_<channel>.root as _file0...`
+`root [1] channel_Tree->Process("DSelector_channel.C+")`
 
 Now the errors should be displayed directly on your screen and hopefully provide a hint as to where the coding error occurred.
 
