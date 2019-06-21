@@ -7,7 +7,7 @@ We'll be using the `gen_amp` generator to simulate our reactions, which allows u
 
 # Example generator configuration
 
-An [example generation file](https://github.com/jrstevenjlab/wm_gluex/blob/master/batch/simulation/gen_KKpi_simple.cfg) for the K+K-pi0 reaction shows how amplitudes can be constructed for different resonance contributions.  We'll start with some of the resonances observed in the [E852 pion beam experiment](https://arxiv.org/pdf/hep-ex/0107042.pdf) for the same reaction:
+An [example generation file](https://github.com/jrstevenjlab/wm_gluex/blob/master/batch/simulation/gen_KKpi_simple.cfg) for the K+K-pi0 reaction shows how amplitudes can be constructed for different resonance contributions.  We'll start with some of the resonances observed in the [E852 pion beam experiment hep-ex/0107042](https://arxiv.org/pdf/hep-ex/0107042.pdf) for the same reaction:
 
 reaction Pi0K+K- Beam Proton Pi0 K+ K-
 
