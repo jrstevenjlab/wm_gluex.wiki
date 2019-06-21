@@ -3,6 +3,8 @@ Current builds of the GlueX software are located at `/sciclone/home10/jrstevens0
 
 `source /sciclone/home10/jrstevens01/analysisGluexI/builds/setup.csh`
 
+We'll be using the `gen_amp` generator to simulate our reactions, which allows us to give as input certain resonances which decay through the 2-body isobar mechanism.
+
 # Example generator configuration
 
 An [example generation file](https://github.com/jrstevenjlab/wm_gluex/blob/master/batch/simulation/gen_KKpi_simple.cfg) for the K+K-pi0 reaction shows how amplitudes can be constructed for different resonance contributions:
@@ -24,7 +26,7 @@ initialize Pi0K+K-::xpol::eta1295_a0pi_S cartesian 1.0 0.0
 initialize Pi0K+K-::xpol::f11420_KStarPlusK_P cartesian 1.0 0.0
 initialize Pi0K+K-::xpol::f11420_KStarMinusK_P cartesian 1.0 0.0
 
-For other final states a similar set of amplitude definitions for the BreitWigner amplitudes can be defined.  This simple example does not include the decay angular distributions, etc. which are needed for the actual amplitude analysis.  More information on the available amplitudes can be found in the [halld_sim repository](https://github.com/JeffersonLab/halld_sim/)
+For other final states a similar set of amplitude definitions for the BreitWigner amplitudes can be defined.  This simple example does not include the decay angular distributions, etc. which are needed for the actual amplitude analysis.  More information on the available amplitudes can be found in the [halld_sim repository](https://github.com/JeffersonLab/halld_sim/tree/master/src/libraries/AMPTOOLS_AMPS)
 
 # Generating events with MCWrapper
 
