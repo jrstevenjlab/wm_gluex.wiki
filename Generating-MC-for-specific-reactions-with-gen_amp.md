@@ -1,7 +1,7 @@
 
-Current builds of the GlueX software are located at /sciclone/home10/jrstevens01/analysisGluexI/builds/ and can be set in your environment with this command
+Current builds of the GlueX software are located at `/sciclone/home10/jrstevens01/analysisGluexI/builds/` and can be set in your environment with this command
 
-source /sciclone/home10/jrstevens01/analysisGluexI/builds/setup.csh
+`source /sciclone/home10/jrstevens01/analysisGluexI/builds/setup.csh`
 
 # Example generator configuration
 
@@ -32,9 +32,9 @@ Once the generator config file is prepared you can create an MCWrapper configura
 
 To generate events in the local interactive mode for testing you can use the command
 
-gluex_MC.py MC.config 30496 100 batch=0
+`gluex_MC.py MC.config 30496 100 batch=0`
 
 To submit jobs which generate many more events
 
-gluex_MC.py MC.config 30496 25000 per_file=1000 batch=1
+`gluex_MC.py MC.config 30496 25000 per_file=1000 batch=1`
 
