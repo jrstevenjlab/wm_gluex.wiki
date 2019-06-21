@@ -12,6 +12,8 @@
 
 [[Debugging DSelector outside of PROOF]]
 
+[[Generating MC for specific reactions with gen_amp]]
+
 ## Useful links:
 
 [How to use GitHub](https://halldweb.jlab.org/wiki/index.php/Guide_to_Using_Git)
