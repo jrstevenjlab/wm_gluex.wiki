@@ -24,11 +24,11 @@ initialize Pi0K+K-::xpol::eta1295_a0pi_S cartesian 1.0 0.0
 initialize Pi0K+K-::xpol::f11420_KStarPlusK_P cartesian 1.0 0.0
 initialize Pi0K+K-::xpol::f11420_KStarMinusK_P cartesian 1.0 0.0
 
-For other final states a similar set of amplitude definitions for the BreitWigner amplitudes can be defined.  
+For other final states a similar set of amplitude definitions for the BreitWigner amplitudes can be defined.  This simple example does not include the decay angular distributions, etc. which are needed for the actual amplitude analysis.  More information on the available amplitudes can be found in the [halld_sim repository](https://github.com/JeffersonLab/halld_sim/)
 
 # Generating events with MCWrapper
 
-Once the generator config file is prepared you can create an MCWrapper configuration file which will generate events and run the full reconstruction to produce the Analysis TTrees for your reaction.  See for example, 
+Once the generator config file is prepared you can create an MCWrapper configuration file which will generate events and run the full reconstruction to produce the Analysis TTrees for your reaction.  See for example, [this config file](https://github.com/jrstevenjlab/wm_gluex/blob/master/batch/simulation/MC.config) for how to set the relevant MCWrapper config parameters.
 
 To generate events in the local interactive mode for testing you can use the command
 
@@ -38,3 +38,6 @@ To submit jobs which generate many more events
 
 `gluex_MC.py MC.config 30496 25000 per_file=1000 batch=1`
 
+The initial goal for this generation step is to simulate what we "think" are the relevant resonances in these channels and see how the measured distributions we obtain from the DSelector match those simulated by these simple models.  
+
+Next, we'll attempt to fit these simulation samples to extract the amplitudes we've used during generation.  This will check to be sure we have a self-consistent process, which is often referred to as an "input-output" test.  
