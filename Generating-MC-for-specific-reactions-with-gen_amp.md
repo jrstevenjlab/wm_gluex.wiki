@@ -9,22 +9,22 @@ We'll be using the `gen_amp` generator to simulate our reactions, which allows u
 
 An [example generation file](https://github.com/jrstevenjlab/wm_gluex/blob/master/batch/simulation/gen_KKpi_simple.cfg) for the K+K-pi0 reaction shows how amplitudes can be constructed for different resonance contributions.  We'll start with some of the resonances observed in the [E852 pion beam experiment hep-ex/0107042](https://arxiv.org/pdf/hep-ex/0107042.pdf) for the same reaction:
 
-reaction Pi0K+K- Beam Proton Pi0 K+ K-
+`reaction Pi0K+K- Beam Proton Pi0 K+ K-`
 
-sum Pi0K+K- xpol
+`sum Pi0K+K- xpol`
 
-amplitude Pi0K+K-::xpol::eta1295_a0pi_S BreitWigner eta1295 0 34 2
-amplitude Pi0K+K-::xpol::eta1295_a0pi_S BreitWigner a0 0 3 4
+`amplitude Pi0K+K-::xpol::eta1295_a0pi_S BreitWigner eta1295 0 34 2`  
+`amplitude Pi0K+K-::xpol::eta1295_a0pi_S BreitWigner a0 0 3 4`
 
-amplitude Pi0K+K-::xpol::f11420_KStarPlusK_P BreitWigner f11420 1 23 4
-amplitude Pi0K+K-::xpol::f11420_KStarPlusK_P BreitWigner KStar 0 2 3
+`amplitude Pi0K+K-::xpol::f11420_KStarPlusK_P BreitWigner f11420 1 23 4`  
+`amplitude Pi0K+K-::xpol::f11420_KStarPlusK_P BreitWigner KStar 0 2 3`
 
-amplitude Pi0K+K-::xpol::f11420_KStarMinusK_P BreitWigner f11420 1 24 3
-amplitude Pi0K+K-::xpol::f11420_KStarMinusK_P BreitWigner KStar 0 2 4
+`amplitude Pi0K+K-::xpol::f11420_KStarMinusK_P BreitWigner f11420 1 24 3`   
+`amplitude Pi0K+K-::xpol::f11420_KStarMinusK_P BreitWigner KStar 0 2 4`
 
-initialize Pi0K+K-::xpol::eta1295_a0pi_S cartesian 1.0 0.0
-initialize Pi0K+K-::xpol::f11420_KStarPlusK_P cartesian 1.0 0.0
-initialize Pi0K+K-::xpol::f11420_KStarMinusK_P cartesian 1.0 0.0
+`initialize Pi0K+K-::xpol::eta1295_a0pi_S cartesian 1.0 0.0`   
+`initialize Pi0K+K-::xpol::f11420_KStarPlusK_P cartesian 1.0 0.0`   
+`initialize Pi0K+K-::xpol::f11420_KStarMinusK_P cartesian 1.0 0.0`
 
 For other final states a similar set of amplitude definitions for the BreitWigner amplitudes can be defined.  This simple example does not include the decay angular distributions, etc. which are needed for the actual amplitude analysis.  More information on the available amplitudes can be found in the [halld_sim repository](https://github.com/JeffersonLab/halld_sim/tree/master/src/libraries/AMPTOOLS_AMPS)
 
