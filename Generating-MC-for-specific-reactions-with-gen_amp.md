@@ -47,8 +47,11 @@ Next, we'll attempt to fit these simulation samples to extract the amplitudes we
 # Create your own build environment for modifying generator
 
 `cd ~/`
+
 `mkdir myBuilds`
+
 `cp /sciclone/home10/jrstevens01/myBuilds/version.xml ./`
+
 `cp /sciclone/home10/jrstevens01/myBuilds/setup.csh ./`
 
 ## Edit version.xml at this line: <package name="halld_sim" home="/sciclone/home10/jrstevens01/myBuilds/halld_sim"/>
@@ -56,9 +59,13 @@ to list your myBuilds directory as the “home” for halld_sim
 
 ## Download and compile your own version of halld_sim
 `git clone https://github.com/JeffersonLab/halld_sim.git`
+
 `cd halld_sim`
+
 `git checkout wm_amp`
+
 `cd src`
+
 `scons -u install -j8`
 
 ## Now when you run the generator you’ll use your private version.  You can change modify:
