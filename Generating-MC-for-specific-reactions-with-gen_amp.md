@@ -15,6 +15,8 @@ An [example generation file](https://github.com/jrstevenjlab/wm_gluex/blob/maste
 
 `amplitude Pi0K+K-::xpol::eta1295_a0pi_S BreitWigner eta1295 0 34 2`  
 `amplitude Pi0K+K-::xpol::eta1295_a0pi_S BreitWigner a0 0 3 4`
+`# angular amplitude parameters: JX LX DaughtersX JIso1 DaughtersIso1 JIso2 DaughtersIso2 ...`
+`amplitude Pi0K+K-::xpol::eta1295_a0pi_S IsobarAngles 1 0 234 1 34`
 
 `amplitude Pi0K+K-::xpol::f11420_KStarPlusK_P BreitWigner f11420 1 23 4`  
 `amplitude Pi0K+K-::xpol::f11420_KStarPlusK_P BreitWigner KStar 0 2 3`
