@@ -63,7 +63,7 @@ Change this line of version.xml
 
 `<package name="halld_sim" home="/sciclone/home10/jrstevens01/myBuilds/halld_sim"/>`
 
-to list your myBuilds directory as the “home” for halld_sim instead of jrstevens01.
+to list your myBuilds directory as the “home” for halld_sim instead of jrstevens01.  Be sure to check that you have the right home10 or home20 for your home directory.
 
 `source setup.csh`  
 
