@@ -43,3 +43,24 @@ To submit jobs which generate many more events
 The initial goal for this generation step is to simulate what we "think" are the relevant resonances in these channels and see how the measured distributions we obtain from the DSelector match those simulated by these simple models.  
 
 Next, we'll attempt to fit these simulation samples to extract the amplitudes we've used during generation.  This will check to be sure we have a self-consistent process, which is often referred to as an "input-output" test.  
+
+# Create your own build environment for modifying generator
+
+cd ~/
+mkdir myBuilds
+cp /sciclone/home10/jrstevens01/myBuilds/version.xml ./
+cp /sciclone/home10/jrstevens01/myBuilds/setup.csh ./
+
+## Edit version.xml at this line: <package name="halld_sim" home="/sciclone/home10/jrstevens01/myBuilds/halld_sim"/>
+to list your myBuilds directory as the “home” for halld_sim
+
+## Download and compile your own version of halld_sim
+git clone https://github.com/JeffersonLab/halld_sim.git
+cd halld_sim
+git checkout wm_amp
+cd src
+scons -u install -j8
+
+## Now when you run the generator you’ll use your private version.  You can change modify:
+halld_sim/src/programs/Simulation/gen_amp/gen_amp.cc -> to display diagnostic histograms 
+halld_sim/src/libraries/AMPTOOLS_AMPS/IsobarAngles.cc -> to change the way the decay angle distribution is calculated
