@@ -54,8 +54,13 @@ Next, we'll attempt to fit these simulation samples to extract the amplitudes we
 
 `cp /sciclone/home10/jrstevens01/myBuilds/setup.csh ./`
 
-## Edit version.xml at this line: <package name="halld_sim" home="/sciclone/home10/jrstevens01/myBuilds/halld_sim"/>
-to list your myBuilds directory as the “home” for halld_sim
+## Edit version.xml: 
+
+Change this line of version.xml
+
+`<package name="halld_sim" home="/sciclone/home10/jrstevens01/myBuilds/halld_sim"/>`
+
+to list your myBuilds directory as the “home” for halld_sim instead of jrstevens01.
 
 ## Download and compile your own version of halld_sim
 `git clone https://github.com/JeffersonLab/halld_sim.git`
