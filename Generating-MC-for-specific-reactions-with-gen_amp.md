@@ -68,15 +68,14 @@ to list your myBuilds directory as the “home” for halld_sim instead of jrste
 `source setup.csh`  
 
 ## Download and compile your own version of halld_sim
-`git clone https://github.com/JeffersonLab/halld_sim.git`
 
-`cd halld_sim`
+In your `myBuilds` directory, do the following  
 
-`git checkout wm_amp`
-
-`cd src`
-
-`scons -u install -j8`
+`git clone https://github.com/JeffersonLab/halld_sim.git`  
+`cd halld_sim`  
+`git checkout wm_amp`  
+`cd src`  
+`scons -u install -j8`  
 
 ## Now when you run the generator you’ll use your private version.  You can change modify:
 `halld_sim/src/programs/Simulation/gen_amp/gen_amp.cc` -> to display diagnostic histograms 
