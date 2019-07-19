@@ -77,6 +77,8 @@ In your `myBuilds` directory, do the following
 `cd src`  
 `scons -u install -j8`  
 
+See the [`wm_amp` branch on GitHub](https://github.com/JeffersonLab/halld_sim/tree/wm_amp/src)
+
 ## Now when you run the generator you’ll use your private version.  You can change modify:
 `halld_sim/src/programs/Simulation/gen_amp/gen_amp.cc` -> to display diagnostic histograms 
 `halld_sim/src/libraries/AMPTOOLS_AMPS/IsobarAngles.cc` -> to change the way the decay angle distribution is calculated
