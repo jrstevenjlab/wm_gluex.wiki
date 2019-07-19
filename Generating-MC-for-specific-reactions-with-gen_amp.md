@@ -87,6 +87,6 @@ See the [`wm_amp` branch on GitHub](https://github.com/JeffersonLab/halld_sim/tr
 
 Instead of running the full simulation and reconstruction, you can just run the generator portion with something like this command:
 
-`gen_amp -c gen_omegapipi_simple.cfg -hd gen_amp_030496_000.hddm -o gen_amp_030496_000.root -n 500 -r 30496 -a 8.0 -b 11.6 -p 8.820 -m 11.614`
+`gen_amp -c /sciclone/home10/jrstevens01/analysisGluexIomegapipi/gen_omegapipi_angles.cfg -hd gen_amp_030496_000.hddm -o gen_amp_030496_000.root -n 500 -r 30496 -a 8.0 -b 11.6 -p 8.820 -m 11.614`
 
 The diagnostic file `gen_amp_diagnostic.root` produced by `gen_amp.cc` has some angular distributions which you should look at to verify you get the expected distribution from `IsobarAngles`.  You should add/modify `gen_amp.cc` in your version of `halld_sim` and recompile to fill additional histograms you need to validate the angular decay contributions you introduce to your generator.
