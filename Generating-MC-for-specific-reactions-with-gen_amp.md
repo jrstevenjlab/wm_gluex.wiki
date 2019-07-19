@@ -65,6 +65,8 @@ Change this line of version.xml
 
 to list your myBuilds directory as the “home” for halld_sim instead of jrstevens01.
 
+`source setup.csh`  
+
 ## Download and compile your own version of halld_sim
 `git clone https://github.com/JeffersonLab/halld_sim.git`
 
