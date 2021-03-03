@@ -38,6 +38,6 @@ However it can sometimes be easier to debug using just a single CPU core, which 
 
 `root [1] gROOT->ProcessLine(".x $(ROOT_ANALYSIS_HOME)/scripts/Load_DSelector.C")` 
 
-`root [2] channel_Tree->Process("DSelector_channel.C+")`  
+`root [2] <channel>_Tree->Process("DSelector_<channel>.C+")`  
 
 Now the errors should be displayed directly on your screen and hopefully provide a hint as to where the coding error occurred.
