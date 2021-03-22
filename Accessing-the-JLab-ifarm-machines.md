@@ -1,5 +1,5 @@
-ssh login.jlab.org
+ssh -X -Y username@login.jlab.org
 
 from login1% prompt
 
-ssh ifarm
+ssh -X -Y ifarm
