@@ -8,6 +8,8 @@
 
 [[Registering as a JLab User]]
 
+Web browser access to JLab cluster through [VDI VMWare Horizon](https://vdi.jlab.org)
+
 ## Useful information for running on W&M HPC
 
 [[Debugging DSelector outside of PROOF]]
