@@ -8,7 +8,7 @@
 
 [[Registering as a JLab User]]
 
-Web browser access to JLab cluster through [VDI VMWare Horizon](https://vdi.jlab.org)
+Web browser access to JLab cluster through [VDI VMWare Horizon](https://vdi.jlab.org).  More instructions can be found [here](https://cc.jlab.org/vdi)
 
 ## Useful information for running on W&M HPC
 
