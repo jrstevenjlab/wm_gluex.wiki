@@ -1,4 +1,4 @@
-We transfer files to the HPC cluster from our personal computers or other locations (and vice-versa) with a tool called [Globus](https://www.globus.org).  A short description is on the [W&M HPC page](https://www.wm.edu/offices/it/services/researchcomputing/using/files/xfers/index.php). 
+We transfer files to the HPC cluster from our personal computers or other locations (and vice-versa) with a tool called [Globus](https://www.globus.org).  A short description is on the [W&M HPC page](https://www.wm.edu/offices/it/services/researchcomputing/using/filesandfilesystems/xfers/globus/). 
 
 # Steps to install Globus:
 1. To get started you'll need to create a "Globus ID" which you can do by filling out [this form](https://www.globusid.org/create).  
