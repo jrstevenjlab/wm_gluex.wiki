@@ -1,6 +1,6 @@
-First request an account on W&M High Performance Computer (HPC) cluster: http://www.wm.edu/offices/it/services/hpc/acctreq/index.php
+First request an account on W&M High Performance Computer (HPC) cluster: https://hpc.wm.edu/acctreq/
 
-This may take a few days to have activated, but once you have your account you can login to the cluster from any linux machine using ssh (see http://www.wm.edu/offices/it/services/hpc/using/access/index.php) for example you can login to one of the HPC servers (eg. bora)
+This may take a couple days to have activated, but once you have your account you can login to the cluster from any linux machine using ssh (see https://www.wm.edu/offices/it/services/researchcomputing/using/) for example you can login to one of the HPC servers (eg. bora)
 
 `ssh -X -Y username@bora.sciclone.wm.edu`
 
